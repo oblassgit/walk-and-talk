@@ -2,6 +2,14 @@ const questionElement = document.getElementById('question');
 const anotherQuestionButton = document.getElementById('another-question');
 let currentIndex = -1;
 
+// Overlapping hidden questions reserve the tallest text height at any width.
+const questionSizing = document.getElementById('question-sizing');
+for (const question of questions) {
+  const sizingText = document.createElement('p');
+  sizingText.textContent = question;
+  questionSizing.append(sizingText);
+}
+
 function showRandomQuestion() {
   if (questions.length === 0) {
     questionElement.textContent = 'Es sind noch keine Fragen hinterlegt.';

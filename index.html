@@ -17,7 +17,10 @@
     <section class="conversation" aria-labelledby="question-heading">
       <h2 id="question-heading">Eine Frage für deinen Weg</h2>
       <div class="question-card">
-        <p id="question" aria-live="polite" aria-atomic="true"></p>
+        <div class="question-space">
+          <p id="question" aria-live="polite" aria-atomic="true"></p>
+          <div id="question-sizing" aria-hidden="true"></div>
+        </div>
         <button id="another-question" type="button" disabled>Nächste Frage</button>
         <noscript>Bitte aktiviere JavaScript, um eine zufällige Frage zu sehen.</noscript>
       </div>

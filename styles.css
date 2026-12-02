@@ -88,12 +88,34 @@ h2 {
   background: #f3f5e9;
 }
 
-#question {
+.question-space {
+  display: grid;
   margin: 0 0 1.75rem;
   font-size: clamp(1.35rem, 2.5vw, 1.75rem);
   font-weight: 500;
   line-height: 1.4;
   overflow-wrap: anywhere;
+}
+
+.question-space > *,
+#question-sizing > p {
+  min-width: 0;
+  grid-area: 1 / 1;
+}
+
+.question-space p {
+  margin: 0;
+}
+
+#question {
+  align-self: center;
+}
+
+#question-sizing {
+  display: grid;
+  visibility: hidden;
+  pointer-events: none;
+  user-select: none;
 }
 
 button,

@@ -20,9 +20,13 @@ function openPage(questionList, randomValues = [0]) {
   let randomIndex = 0;
   const context = vm.createContext({
     document: {
+      createElement() {
+        return { textContent: '' };
+      },
       getElementById(id) {
         if (id === 'question') return question;
         if (id === 'another-question') return button;
+        if (id === 'question-sizing') return { append() {} };
         throw new Error(`Unexpected element: ${id}`);
       },
     },
