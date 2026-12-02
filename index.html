@@ -3,17 +3,29 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Frage für dich</title>
+  <title>Walk &amp; Talk – Fragen für euren Weg</title>
+  <meta name="description" content="Neue Leute kennenlernen und ins Gespräch kommen: Walk &amp; Talk am TUM Campus im Olympiapark, München. Entdeckt Fragen für euren gemeinsamen Weg.">
   <link rel="stylesheet" href="styles.css">
   <script src="questions.js" defer></script>
   <script src="index.js" defer></script>
 </head>
 <body>
   <main>
-    <h1>Eine Frage für dich</h1>
-    <p id="question" aria-live="polite" aria-atomic="true"></p>
-    <button id="another-question" type="button" disabled>Nächste Frage</button>
-    <noscript>Bitte aktiviere JavaScript, um eine zufällige Frage zu sehen.</noscript>
+    <header class="event">
+      <h1>Walk <span>&amp; Talk</span></h1>
+    </header>
+    <section class="conversation" aria-labelledby="question-heading">
+      <h2 id="question-heading">Eine Frage für deinen Weg</h2>
+      <div class="question-card">
+        <p id="question" aria-live="polite" aria-atomic="true"></p>
+        <button id="another-question" type="button" disabled>Nächste Frage</button>
+        <noscript>Bitte aktiviere JavaScript, um eine zufällige Frage zu sehen.</noscript>
+      </div>
+      <div class="flyer">
+        <a class="flyer-link" href="flyer.pdf" target="_blank" rel="noopener noreferrer" aria-describedby="flyer-note">Flyer ansehen <span aria-hidden="true">↗</span></a>
+        <p id="flyer-note">Alle Infos zum Walk &amp; Talk · PDF</p>
+      </div>
+    </section>
   </main>
 </body>
 </html>
